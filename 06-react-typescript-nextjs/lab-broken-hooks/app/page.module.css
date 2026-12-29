@@ -1,0 +1,29 @@
+.page {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  font-family: var(--font-geist-sans);
+}
+
+.intro {
+  margin-bottom: 32px;
+}
+
+.heading {
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.subheading {
+  margin-top: 8px;
+  font-size: 16px;
+  color: #666;
+}
+
+@media (prefers-color-scheme: dark) {
+  .subheading {
+    color: #999;
+  }
+}
